@@ -1,0 +1,11 @@
+crewai==1.15.5
+crewai-tools==1.15.5
+litellm==1.76.1
+ollama
+pymupdf
+python-dotenv
+streamlit
+pdfplumber
+openai
+pydantic
+reportlab

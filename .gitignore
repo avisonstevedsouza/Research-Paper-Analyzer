@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.env/
+
+# Environment Variables
+.env
+
+# Output files
+output/
+
+# VS Code
+.vscode/
+
+# Streamlit
+.streamlit/
+
+# macOS
+.DS_Store
